@@ -2,11 +2,10 @@
 
 **Fast Local File & Document Searcher** adalah aplikasi desktop ringan untuk memindai, mengindeks, dan mencari isi dokumen lokal secara instan dan luring (*offline*). Aplikasi ini memadukan kecepatan pemrosesan paralel **Rust** dan mesin pencari *full-text* **Tantivy** dengan antarmuka desktop modern berbasis **Tauri v2**, **React**, dan **TypeScript**.
 
-<<<<<<< HEAD
+
 ![Tampilan Aplikasi](./docs/screeenshot.jpeg)
 =======
 ![Tampilan Aplikasi](docs/screenshot.jpeg)
->>>>>>> b70a9772bf0b1d9d0e429a2cf3ef42355f349b72
 
 ---
 
@@ -24,11 +23,10 @@
 
 Aplikasi memisahkan logika inti pencarian (`core/`) dari lapisan jembatan Tauri (`commands.rs`) dan antarmuka pengguna (`src/`).
 
-<<<<<<< HEAD
 ![Diagram Arsitektur](./docs/architecture.jpeg)
 =======
 ![Diagram Arsitektur](docs/architecture.jpeg)
->>>>>>> b70a9772bf0b1d9d0e429a2cf3ef42355f349b72
+
 
 ---
 
