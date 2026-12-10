@@ -4,8 +4,6 @@
 
 
 ![Tampilan Aplikasi](./docs/screeenshot.jpeg)
-=======
-![Tampilan Aplikasi](docs/screenshot.jpeg)
 
 ---
 
@@ -24,8 +22,6 @@
 Aplikasi memisahkan logika inti pencarian (`core/`) dari lapisan jembatan Tauri (`commands.rs`) dan antarmuka pengguna (`src/`).
 
 ![Diagram Arsitektur](./docs/architecture.jpeg)
-=======
-![Diagram Arsitektur](docs/architecture.jpeg)
 
 
 ---
