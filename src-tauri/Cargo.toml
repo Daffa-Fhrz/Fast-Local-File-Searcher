@@ -1,0 +1,23 @@
+[package]
+name = "fast-file-searcher"
+version = "0.1.0"
+description = "Fast local file & document searcher"
+edition = "2021"
+
+[lib]
+name = "fast_file_searcher"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+anyhow = "1"
+open = "5"
+pdf-extract = "0.12"
+rayon = "1"
+serde = { version = "1", features = ["derive"] }
+tantivy = "0.27"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+thiserror = "2"
+walkdir = "2"
